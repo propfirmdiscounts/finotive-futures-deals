@@ -58,7 +58,7 @@ Total deals tracked: **7**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-11-27 | Finotive Futures: 65% Off Instant, 50% Off One Step Accounts | 65% off | 2026-11-29 13:00 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/) |
-| 2026-11-23 | Finotive Futures: 60% Off Instant, 40% Off One Step | 60% off | 2026-11-30 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-black-friday-60-off-instant/) |
+| 2026-11-23 | Finotive Futures: 60% Off Instant, 40% Off One Step | 60% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-black-friday-60-off-instant/) |
 | 2026-11-12 | Finotive Futures: 60% Off Instant - New Traders | 60% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-new-traders/) |
 | 2026-10-28 | Finotive Futures: 50% off Instant, 40% off One Step for Halloween | 50% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-halloween-50-off-instant-40-off-one-step/) |
 | 2026-10-22 | Finotive Futures: 50% Off Instant and 40% Off One Step Accounts | 50% off | 2026-10-25 17:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-50-off-instant-40-off-one-step/) |

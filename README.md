@@ -1,6 +1,6 @@
 # Finotive Futures Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Finotive Futures discount code is PFDDEAL — 25% OFF, which can be applied on the checkout page anytime. The newest is "65% Off Instant, 50% Off One Step Accounts".
+As of December 2026, the verified Finotive Futures discount code is PFDDEAL — 25% OFF, which can be applied on the checkout page anytime. The newest is "Instant Accounts at 60% Off, One Step at 45% Off".
 
 > Finotive Futures s a futures trading evaluation and funding platform built for traders who want to demonstrate their ability, develop consistency, and access performance-based earning opportunities without risking substantial personal capital.
 > As part of the wider Finotive One ecosystem, Finotive Futures connects seamlessly with Finotive Funding, Finotive Markets and Finotive Pay. Traders benefit from one Finotive One account, one identity-verification process and one connected wallet, creating a simpler and more efficient experience across the entire Finotive ecosystem.
@@ -23,15 +23,14 @@ As of December 2026, the verified Finotive Futures discount code is PFDDEAL — 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Finotive Futures API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Finotive Futures deal: 65% Off Instant, 50% Off One Step Accounts
+## Latest Finotive Futures deal: Instant Accounts at 60% Off, One Step at 45% Off
 
-- Published: 2026-11-27
-- Offer ends: 2026-11-29 13:00 (ended)
-- Offer: 65% off
-- Event: Black Friday
-- Scope: Instant Accounts And One Step Accounts
+- Published: 2026-12-07
+- Offer ends: 2026-12-15
+- Offer: 60% off
+- Scope: Instant Accounts, One Step Accounts, Futures
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Finotive Futures Deal Page](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/)
+- Deal page: [Finotive Futures Deal Page](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/)
 
 ## Finotive Futures Discount Code & Deals History FAQ
 
@@ -45,18 +44,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Finotive Futures deal?**
 
-**65% Off Instant, 50% Off One Step Accounts** — published 2026-11-27. Offer ends: 2026-11-29 13:00 (ended). The offer is 65% off.
+**Instant Accounts at 60% Off, One Step at 45% Off** — published 2026-12-07. Offer ends: 2026-12-15. The offer is 60% off.
 
 ---
 
 ## Finotive Futures Deals History
 
-Total deals tracked: **7**
+Total deals tracked: **8**
 
-### 2026 (7 deals)
+### 2026 (8 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-07 | Finotive Futures: Instant Accounts at 60% Off, One Step at 45% Off | 60% off | 2026-12-15 | — | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/) |
 | 2026-11-27 | Finotive Futures: 65% Off Instant, 50% Off One Step Accounts | 65% off | 2026-11-29 13:00 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/) |
 | 2026-11-23 | Finotive Futures: 60% Off Instant, 40% Off One Step | 60% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-black-friday-60-off-instant/) |
 | 2026-11-12 | Finotive Futures: 60% Off Instant - New Traders | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-new-traders/) |

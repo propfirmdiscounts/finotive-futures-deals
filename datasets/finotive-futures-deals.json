@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13879,
+    "title": "Flex Evaluation Entry At 70% Off",
+    "offer_type": "coupon",
+    "discount_value": "70%",
+    "scope": [
+      "Flex, Instant And One Step Accounts"
+    ],
+    "date_published": "2026-12-16",
+    "date_exp": "2027-01-01",
+    "event": "Christmas",
+    "last_verified": "2026-12-16",
+    "post_url": "https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-flex-70-off-christmas-launch/",
+    "prop_firm": "Finotive Futures",
+    "prop_firm_slug": "finotive-futures",
+    "standing_code": "PFDDEAL",
+    "standing_discount": "25%",
+    "activation_link": "https://propfirmdiscount.com/go/finotivefutures",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/finotive-futures/"
+  },
+  {
     "deal_id": 13647,
     "title": "Instant Accounts at 60% Off, One Step at 45% Off",
     "offer_type": "coupon",

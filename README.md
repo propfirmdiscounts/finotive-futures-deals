@@ -26,7 +26,7 @@ As of December 2026, the verified Finotive Futures discount code is PFDDEAL — 
 ## Latest Finotive Futures deal: Instant Accounts at 60% Off, One Step at 45% Off
 
 - Published: 2026-12-07
-- Offer ends: 2026-12-15
+- Offer ends: 2026-12-15 (ended)
 - Offer: 60% off
 - Scope: Instant Accounts, One Step Accounts, Futures
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -44,7 +44,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Finotive Futures deal?**
 
-**Instant Accounts at 60% Off, One Step at 45% Off** — published 2026-12-07. Offer ends: 2026-12-15. The offer is 60% off.
+**Instant Accounts at 60% Off, One Step at 45% Off** — published 2026-12-07. Offer ends: 2026-12-15 (ended). The offer is 60% off.
 
 ---
 
@@ -56,7 +56,7 @@ Total deals tracked: **8**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-07 | Finotive Futures: Instant Accounts at 60% Off, One Step at 45% Off | 60% off | 2026-12-15 | — | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/) |
+| 2026-12-07 | Finotive Futures: Instant Accounts at 60% Off, One Step at 45% Off | 60% off | 2026-12-15 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-45-off-one-step/) |
 | 2026-11-27 | Finotive Futures: 65% Off Instant, 50% Off One Step Accounts | 65% off | 2026-11-29 13:00 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/) |
 | 2026-11-23 | Finotive Futures: 60% Off Instant, 40% Off One Step | 60% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-black-friday-60-off-instant/) |
 | 2026-11-12 | Finotive Futures: 60% Off Instant - New Traders | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-60-off-instant-new-traders/) |
